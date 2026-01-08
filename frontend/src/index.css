@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    background: #007bff;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    background: #333;
+    padding: 10px 0;
+}
+
+.navbar a {
+    color: white;
+    padding: 10px 15px;
+}
+
+.navbar a:hover {
+    background: #575757;
+}
+
+.sidebar {
+    width: 200px;
+    background: #f8f9fa;
+    padding: 15px;
+    position: fixed;
+    height: 100%;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px;
+    color: #333;
+}
+
+.sidebar a:hover {
+    background: #e2e2e2;
+}
+
+.main-content {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+.footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #333;
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Estilos para el navbar elegante */
+.navbar-elegant {
+    border-bottom: 3px solid #00028f;
+    background: linear-gradient(to bottom, #ffffff 0%, #f8f9fa 100%) !important;
+}
+
+/* Estilos para el título del hospital en el navbar */
+.hospital-title {
+    font-family: 'Georgia', 'Garamond', 'Times New Roman', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #00028f 0%, #0d47a1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 1px;
+    text-shadow: none;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.hospital-title::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #00028f, #0d47a1);
+    transition: width 0.3s ease;
+}
+
+.navbar-brand:hover .hospital-title::after {
+    width: 100%;
+}
